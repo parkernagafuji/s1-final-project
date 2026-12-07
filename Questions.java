@@ -1,6 +1,3 @@
-import java.until.ArrayLists;
-import java.until.Scanner;
-
 public class Questions {
     private String prompt;
     private String level;
@@ -13,5 +10,15 @@ public Questions(String prompt, String level, String answer){
     this.answer = answer;
 
 }
+public String getLevel(){
+    return level;
+}
+public String getPrompt(){
+    return prompt;
+}
+public String getAnswer(){
+    return answer;
+}
+
 
 }
